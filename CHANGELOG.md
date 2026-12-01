@@ -1,6 +1,12 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## v1.13.0 (2026-12-01)
+### Added
+- [87e66d7](https://github.com/fabulator/renovate-config-fabulator/commit/87e66d72bdc83c85472fd9efaab9b050774a1116) Support for private packages from GitHub Packages registry (#32)
+
+Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
+
 ## v1.12.0 (2026-11-26)
 ### Changed
 - [afeb51d](https://github.com/fabulator/renovate-config-fabulator/commit/afeb51d89e672494eff15006a8633e192b4f51b8) Run lock file maintenance monthly without minimum release age (#31)
