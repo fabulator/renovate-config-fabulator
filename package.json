@@ -38,6 +38,15 @@
       "commitMessageAction": "Changed: Update",
       "semanticCommits": "disabled",
       "commitMessageLowerCase": "never",
+      "hostRules": [
+        {
+          "matchHost": "npm.pkg.github.com",
+          "hostType": "npm",
+          "token": "{{ secrets.GH_PACKAGES_TOKEN }}"
+        }
+      ],
+      "npmrc": "@fabulator:registry=https://npm.pkg.github.com/",
+      "npmrcMerge": true,
       "lockFileMaintenance": {
         "enabled": true,
         "automerge": true,
